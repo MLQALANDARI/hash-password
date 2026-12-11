@@ -28,3 +28,26 @@ while not should_end:
     if restart == "no":
         should_end = True
         print("Goodbye!")
+                
+# def encrypt(plan_text, shift_amount):
+#     cipher_text = ""
+#     for letter in plan_text:
+#         position = alphabet.index(letter)
+#         new_position = position + shift_amount
+#         new_letter = alphabet[new_position]
+#         cipher_text += new_letter
+#     print(f"The encoded text is {cipher_text}")
+    
+# def decrypt(plan_text, shift_amount):
+#     cipher_text = ""
+#     for letter in plan_text:
+#         position = alphabet.index(letter)
+#         new_position = position - shift_amount
+#         new_letter = alphabet[new_position]
+#         cipher_text += new_letter
+#     print(f"The decoded text is {cipher_text}")
+
+# if direction == "encode":
+#     encrypt(plan_text=text,shift_amount=shift)
+# elif direction == "decode":
+#     decrypt(cipher_text=text, shift_amount=shift)
