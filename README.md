@@ -81,6 +81,7 @@ Modular arithmetic
 👨‍💻 Author
 
 Created by ML ENG Qalandari.
+by the end of the code there are some codes that commented you can use those codes if you like to work with functions.
 
 📄 License
 
